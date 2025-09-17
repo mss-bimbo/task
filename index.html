@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header >
+<div class="logo"> Pixlab</div>
+
+<nav>
+    <ul class="navlinks">
+        <li><a href="#"> Design</a></li>
+         <li><a href="#"> Practices</a></li>
+          <li><a href="#"> Portfolio</a></li>
+           <li><a href="#"> Pages</a></li>
+            <li><a href="#">Blog</a></li>
+             <li><a href="#"> Contacts</a></li>
+    </ul>
+</nav>
+
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+   
+    </header>
+
+    <main class="section">
+        <div class="section-text">
+        <h1>
+            Brand, Design & Development Agency
+        </h1>
+        <p>Your innovative solutions for success. We blend creativity with strategy to deliver impactful
+digital experiences that drive growth.
+        </p>
+        </div>
+        <div class="section-img">
+        <img src="image.jpg" alt="office conversation">
+        </div>
+    </main>
+
+    <script>
+        const toggle = document.getElementById('menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+toggle.addEventListener('click', () =>{
+    navLinks.classList.toggle('active');
+    toggle.classList.toggle('open');
+});
+    </script>
+</body>
+</html>
+
+
